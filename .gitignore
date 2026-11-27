@@ -235,3 +235,12 @@ checkpoints/
 # Credentials
 credentials.json
 *.key
+
+# Dataset — vídeos e landmarks extraídos (não commitar)
+data/raw/*.mp4
+data/raw/*.avi
+data/raw/*.mov
+data/landmarks/*.npy
+data/landmarks/*.csv
+!data/raw/.gitkeep
+!data/landmarks/.gitkeep
