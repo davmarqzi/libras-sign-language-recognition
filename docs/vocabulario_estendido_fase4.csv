@@ -1,0 +1,36 @@
+Sinal,Categoria,Motivo de exclusão do MVP
+Olá,Saudação,Sinônimo de Oi (mesma configuração)
+Até logo,Saudação,Similar a Tchau
+Como vai,Saudação,Ambíguo com Tudo bem (expressão facial decide)
+Tudo bem,Saudação,Ambíguo com Como vai
+Com licença,Saudação,Similar a Prazer
+Talvez,Sim/não,Expressão facial é parte essencial
+Discordo,Sim/não,Ambíguo com Não
+Ok,Comunicação,Similar a Concordo
+Ela,Pronome,Classe única Ele/Ela (contexto não capturável)
+Eles,Pronome,Similar a Ele (plural por arco)
+Seis,Número,Ambíguo com Sete/Oito/Nove (dedos curvados)
+Sete,Número,Idem
+Oito,Número,Idem
+Nove,Número,Idem
+Vinte,Número,Similar a Dois (torção)
+Trinta,Número,Similar a Três (movimento)
+Cinquenta,Número,Configuração mista (5→S)
+Cem,Número,Configuração combinada complexa
+Sábado,Dia/tempo,Configuração S (similar a Trabalho)
+Domingo,Dia/tempo,Configuração D (ambíguo)
+Amanhã,Dia/tempo,Arco direcional (similar a Ontem)
+Ontem,Dia/tempo,Arco direcional (similar a Amanhã)
+Semana,Dia/tempo,Depende de duas mãos (braço contralateral)
+Mês,Dia/tempo,Similar a Um (movimento horizontal)
+Quanto,Pergunta,Ambíguo com O quê (mãos abertas alternadas)
+Qual,Pergunta,Similar a Onde (balanço lateral)
+Apresentação,Corporativo,Similar a Projeto (abertura)
+Problema,Corporativo,Ambíguo com Trabalho (expressão facial)
+Empresa,Corporativo,Similar a Reunião (telhado)
+Agendar,Corporativo,Movimento de escrita (complexo)
+Decisão,Corporativo,Similar a Prazo (corte)
+Resultado,Corporativo,Abertura de punho (complexo)
+Meta,Corporativo,Similar a Prazo (deslocamento)
+Orçamento,Corporativo,Movimentos alternados (complexo)
+Pode esperar,Comunicação,Configuração composta (concha sobre base)

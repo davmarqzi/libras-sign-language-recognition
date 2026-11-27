@@ -1,0 +1,51 @@
+Sinal,Categoria,Configuração de mão,Movimento,Ponto de articulação,Orientacião,Expressões não manuais,Tipo,Nº de frames sugerido,Mão dominante,Observação
+Oi,Saudação,Mão aberta (5) dedos estendidos e separados,Abanar (vai-e-venha lateral) repetido,Espaço neutro ao lado do rosto/ombro,Palma para fora,Sorriso leve,Dinâmico,20,Direita,Similar a Tchau; diferenciar por posição (rosto vs corpo)
+Bom dia,Saudação,Mão aberta (ou B) dedos juntos,Elevação da mão (sobe),À frente do rosto altura do queixo,Palma para cima,Nenhuma ou leve sorriso,Dinâmico,20,Direita,
+Boa tarde,Saudação,Mão aberta (5),Deslocamento suave para baixo/lateral,À frente do peito/ombro,Palma para baixo,Nenhuma,Dinâmico,20,Direita,
+Boa noite,Saudação,Mão fechada ou em concha (A/C),Cabeça inclina para o lado junto com a mão,Lateral do rosto (bochecha),Palma voltada para o rosto,Olhos semicerrados,Dinâmico,20,Direita,Expressão facial é parte do sinal
+Tchau,Saudação,Mão aberta (5),Abanar (vai-e-venha) repetido,Espaço neutro ao lado do corpo,Palma para fora,Leve aceno,Dinâmico,20,Direita,Similar a Oi; posição mais baixa
+Prazer,Saudação,Mão aberta (5),Desliza do centro do peito para baixo/lado,Peito,Palma contra o peito,Sorriso,Dinâmico,20,Direita,Similar a Por favor; diferenciar por trajetória
+Desculpa,Saudação,Punho fechado (A/S),Rotação circular pequena,Centro do peito,Dorso da mão para fora,Expressão de arrependimento,Dinâmico,20,Direita,Similar a Concordo; diferenciar por movimento circular
+Sim,Sim/não,Punho fechado (A),Flexão de pulso para cima/baixo repetida,Espaço neutro à frente do peito,Dorso da mão para cima,Confirmação,Dinâmico,15,Direita,
+Não,Sim/não,Indicador e médio estendidos,Batida repetida dos dedos no polegar,Espaço neutro à frente do peito,Palma para cima/torcendo,Negação,Dinâmico,15,Direita,
+Não sei,Sim/não,Mão aberta (5),Desloca da testa para frente abrindo/fechando,Testa,Palma voltada para o rosto,Expressão de dúvida,Dinâmico,20,Direita,
+Concordo,Sim/não,Punho com polegar para cima,Sobe e desce firmemente,Espaço neutro à frente do peito,Dorso da mão para cima,Assentimento,Dinâmico,15,Direita,Similar a Desculpa; movimento é sobe/desce não circular
+Obrigado,Comunicação,Dedos estendidos e juntos (B fechado),Mão parte do queixo e se move para frente,Queixo,Palma voltada para o corpo,Sorriso leve,Dinâmico,20,Direita,
+Por favor,Comunicação,Mão aberta (B),Círculo no peito,Peito,Palma contra o peito,Expressão gentil,Dinâmico,20,Direita,Similar a Prazer; movimento é círculo não deslize
+Pode repetir,Comunicação,Mãos abertas (5),Movimento alternado para frente,Espaço neutro à frente do peito,Palmas para cima,Pergunta: sobrancelhas levantadas,Dinâmico,25,Ambas,
+Não entendi,Comunicação,Mão em 5 (ou punho),Sacudida lateral com rotação,À frente da têmpora,Palma alternando,Expressão confusa,Dinâmico,20,Direita,
+Mais devagar,Comunicação,Mão aberta (5/B),Deslocamento lento para baixo,Espaço neutro à frente do peito,Palma para baixo,Pedido,Dinâmico,25,Direita,
+Um momento,Comunicação,Mão em 1 (ou 5),Parada firme leve toque no ar,À frente do peito,Palma para fora,Pedido de paciência,Dinâmico,15,Direita,
+Entendi,Comunicação,Punho fechado (S),Toque rápido na testa saindo para frente,Testa,Dorso da mão para fora,Expressão de entendimento,Dinâmico,15,Direita,
+Eu,Pronome,Mão em 1 (indicador),Apontar firme para o próprio peito,Peito/busto,Dorso da mão para fora,Nenhuma,Estático,1,Direita,
+Você,Pronome,Mão em 1,Apontar para o interlocutor,Espaço neutro (direção do interlocutor),Dorso da mão para cima,Nenhuma,Estático,1,Direita,
+Ele,Pronome,Mão em 1,Apontar para o espaço neutro lateral,Espaço neutro lateral,Dorso da mão para cima,Nenhuma,Estático,1,Direita,Classe única Ele/Ela (contexto não capturável)
+Nós,Pronome,Mão em 1 (ou aberta),Desliza em arco incluindo o grupo,Do peito para o espaço neutro à frente,Palma para dentro,Nenhuma,Dinâmico,20,Direita,
+Vocês,Pronome,Mão em 1,Apontar com arco cobrindo os interlocutores,Espaço neutro à frente,Dorso da mão para cima,Nenhuma,Dinâmico,20,Direita,
+Zero,Número,Punho fechado (ou forma de O),Estático,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Estático,1,Direita,
+Um,Número,Indicador estendido,Estático,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Estático,1,Direita,
+Dois,Número,Mão em V (indicador+médio),Estático,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Estático,1,Direita,
+Três,Número,Indicador médio e anelar estendidos,Estático,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Estático,1,Direita,
+Quatro,Número,Quatro dedos estendidos (polegar dobrado),Estático,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Estático,1,Direita,
+Cinco,Número,Mão aberta (5),Estático,Espaço neutro à frente do peito,Palma para frente,Nenhuma,Estático,1,Direita,
+Dez,Número,Punho fechado com polegar estendido,Balanço do polegar para cima/baixo,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Dinâmico,15,Direita,
+Segunda-feira,Dia/tempo,Polegar estendido,Estático ou leve toque,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Estático,1,Direita,Numeração de dedos; cuidado com confusão entre dias
+Terça-feira,Dia/tempo,Indicador estendido,Estático ou leve toque,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Estático,1,Direita,Idem
+Quarta-feira,Dia/tempo,Médio estendido,Estático ou leve toque,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Estático,1,Direita,Idem
+Quinta-feira,Dia/tempo,Anelar estendido,Estático ou leve toque,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Estático,1,Direita,Idem
+Sexta-feira,Dia/tempo,Mindinho estendido,Estático ou leve toque,Espaço neutro à frente do peito,Dorso da mão para cima,Nenhuma,Estático,1,Direita,Idem
+Hoje,Dia/tempo,Mãos abertas (5) juntas,Descem juntas em movimento curto,À frente do peito,Palmas uma contra a outra,Nenhuma,Dinâmico,15,Ambas,
+O quê,Pergunta,Mãos abertas (5),Sacudidas alternadas (sobe/desce),À frente do peito,Palmas para cima,Pergunta: sobrancelhas franzidas,Dinâmico,20,Ambas,
+Quem,Pergunta,Mão em 1,Roca o lábio inferior (leve vai-e-venha),Lábios,Palma voltada para o rosto,Pergunta: sobrancelhas franzidas,Dinâmico,15,Direita,
+Quando,Pergunta,Mão em 1 (ou 5),Círculo/pergunta no ar,Espaço neutro à frente,Palma para cima,Pergunta: sobrancelhas franzidas,Dinâmico,20,Direita,
+Onde,Pergunta,Mãos em 1,Apontam direções alternadas,À frente do peito,Conforme a direção apontada,Pergunta: sobrancelhas franzidas,Dinâmico,20,Ambas,
+Por quê,Pergunta,Mão em 1,Roca o queixo com puxada rápida,Queixo,Palma para o rosto,Pergunta: sobrancelhas franzidas,Dinâmico,15,Direita,
+Como,Pergunta,Mãos em 1 (ou abertas),Batem alternadamente na palma da mão base,À frente do peito,Palma para baixo,Pergunta: sobrancelhas franzidas,Dinâmico,20,Ambas,
+Reunião,Corporativo,Mãos abertas (5) dedos entrelaçando,Aproximação e fechamento conjunto das mãos,Espaço neutro à frente do peito,Palmas uma para a outra,Nenhuma,Dinâmico,20,Ambas,Similar a Equipe e Projeto; diferenciar por entrelaçamento
+Equipe,Corporativo,Mãos em 5 juntas,Sobem juntas,À frente do peito,Palmas uma contra a outra,Nenhuma,Dinâmico,15,Ambas,Similar a Reunião; movimento é subida
+Projeto,Corporativo,Mãos em 5 com dedos entrelaçados,Se separam abrindo,À frente do peito,Palmas uma para a outra abrindo,Nenhuma,Dinâmico,20,Ambas,Similar a Reunião; movimento é abertura
+Prazo,Corporativo,Mão dominante em B vertical mão base horizontal,Corte da mão dominante sobre a base,À frente do peito,Palma para dentro,Nenhuma,Dinâmico,15,Ambas,
+Trabalho,Corporativo,Punhos fechados (S),Batem alternadamente (martelo),Espaço neutro à frente do peito,Dorso para cima,Nenhuma,Dinâmico,20,Ambas,Ambíguo com Problema; Problema fica fora do MVP
+Cliente,Corporativo,Mão em 5 com palma para o corpo,Balanço suave,À frente do peito,Palma para o corpo,Nenhuma,Dinâmico,15,Direita,
+E-mail,Corporativo,Mão em E,Movimento de envio para frente,Espaço neutro à frente,Palma para cima,Nenhuma,Dinâmico,15,Direita,
+Contrato,Corporativo,Mãos em S/A,Apertam-se/encostam firmemente,Espaço neutro à frente do peito,Dorso para cima,Nenhuma,Dinâmico,15,Ambas,
