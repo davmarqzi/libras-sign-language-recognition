@@ -44,12 +44,13 @@ The project is currently in the learning and experimentation stage. The first ex
 - [x] Understood the 21 hand landmarks
 - [x] Explored landmark coordinates
 - [x] Experimented with MediaPipe Holistic
+- [x] Defined initial 50-sign vocabulary and official dictionary
 
 ### In Progress
 
 - [ ] Study CNN-based image classification
 - [ ] Study RNN/LSTM-based sequence classification
-- [ ] Explore combined spatial and temporal modeling
+- [ ] Designing landmark dataset collection protocol
 
 ### Planned
 
@@ -123,6 +124,21 @@ Building these also meant dealing with a real compatibility problem: the `mp.sol
 MediaPipe provides 21 landmarks for each detected hand, each with spatial coordinates (x, y, z). This representation allows the project to work with structured information about hand position and movement rather than directly processing raw video frames.
 
 ## Spatial and Temporal Modeling
+
+## Pipeline (planned)
+
+```mermaid
+flowchart TD
+    A[Câmera do usuário] --> B[MediaPipe Holistic]
+    B --> C{Detector Estático vs Dinâmico}
+    C -->|Baixo desvio-padrão| D[Modelo Estático MLP/RF]
+    C -->|Alto desvio-padrão| E[Modelo Dinâmico LSTM/GRU]
+    D --> F[Suavização temporal]
+    E --> F
+    F --> G[Texto traduzido]
+    G --> H[Overlay de legenda]
+    H --> I[Videochamada Meet/Zoom]
+```
 
 A major challenge of sign language recognition is that a sign is not always defined by a single static hand position; movement over time can contain important information. This motivates studying two types of models: CNNs for spatial patterns in a single frame, and RNNs/LSTMs for sequences where the order of observations over time matters. The project will investigate how these two forms of information can be combined for sign recognition.
 
