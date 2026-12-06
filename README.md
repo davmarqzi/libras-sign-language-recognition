@@ -48,6 +48,8 @@ The project is currently in the learning and experimentation stage. The first ex
 - [x] Built the initial dataset folder structure and recording protocol
 - [x] Created landmark extraction pipeline with normalization
 - [x] Designed and trained the first baseline LSTM model architecture
+- [x] Designed the MVP system architecture and pipeline diagram
+- [x] Wrote the 1-2 page MVP scope document
 
 ### In Progress
 
