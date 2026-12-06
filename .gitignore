@@ -252,3 +252,4 @@ data/landmarks
 # Ignorar modelos treinados
 models/*.keras
 models/*.h5
+models/
