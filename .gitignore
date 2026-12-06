@@ -244,3 +244,11 @@ data/landmarks/*.npy
 data/landmarks/*.csv
 !data/raw/.gitkeep
 !data/landmarks/.gitkeep
+venv/
+__pycache__/
+data/raw
+data/landmarks
+
+# Ignorar modelos treinados
+models/*.keras
+models/*.h5
