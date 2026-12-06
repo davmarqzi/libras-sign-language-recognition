@@ -186,6 +186,14 @@ A major challenge of sign language recognition is that a sign is not always defi
 - OpenCV
 - MediaPipe
 
+## How to Reproduce the Baseline Model
+
+To reproduce the first LSTM baseline model:
+1. Ensure your dataset videos are in `data/raw/`.
+2. Run the feature extraction script: `python3 scripts/extract_landmarks.py`
+3. Open the Jupyter Notebook: `notebooks/03-baseline-classifier.ipynb`
+4. Run all cells to train and save the model to `models/modelo_libras.keras`.
+
 ## Repository Structure
 
 ```
