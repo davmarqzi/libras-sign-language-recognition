@@ -45,12 +45,14 @@ The project is currently in the learning and experimentation stage. The first ex
 - [x] Explored landmark coordinates
 - [x] Experimented with MediaPipe Holistic
 - [x] Defined initial 50-sign vocabulary and official dictionary
+- [x] Built the initial dataset folder structure and recording protocol
+- [x] Created landmark extraction pipeline with normalization
+- [x] Designed and trained the first baseline LSTM model architecture
 
 ### In Progress
 
-- [ ] Study CNN-based image classification
-- [ ] Study RNN/LSTM-based sequence classification
-- [ ] Designing landmark dataset collection protocol
+- [ ] Collecting initial video dataset (Oi and Tchau)
+- [ ] Testing the real-time recognition pipeline
 
 ### Planned
 
