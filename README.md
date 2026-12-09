@@ -16,8 +16,6 @@ Communication is a fundamental part of human interaction, yet language barriers 
 
 The personal motivation behind this project comes from spending time with my girlfriend's mother, who is blind. Seeing up close how complicated daily life can be for people with disabilities pushed me to use my technical skills toward something that could actually help accessibility and quality of life for people in similar situations, rather than another generic coding project.
 
-This project was created as an independent learning and research project to explore how machine learning and computer vision can be applied to Brazilian Sign Language.
-
 Beyond building a final application, the project is also an opportunity to study the complete process of developing a machine learning system: understanding the problem, collecting and processing data, selecting appropriate representations, training models, evaluating their performance, analyzing errors, and integrating the model into a real-time application.
 
 ## Project Status
@@ -32,24 +30,14 @@ The project is currently in the learning and experimentation stage. The first ex
 - [x] Loaded and explored the MNIST dataset
 - [x] Created training, validation, and test sets
 - [x] Built a simple neural network classifier
-- [x] Compiled the model using Adam and sparse categorical cross-entropy
-- [x] Trained the model
-- [x] Evaluated the model on unseen test data
-- [x] Generated predictions
-- [x] Compared predictions with ground-truth labels
-- [x] Performed basic error analysis
-- [x] Visualized incorrect predictions
 - [x] Learned MediaPipe
 - [x] Captured hand landmarks from a webcam
 - [x] Understood the 21 hand landmarks
-- [x] Explored landmark coordinates
 - [x] Experimented with MediaPipe Holistic
 - [x] Defined initial 50-sign vocabulary and official dictionary
 - [x] Built the initial dataset folder structure and recording protocol
 - [x] Created landmark extraction pipeline with normalization
 - [x] Designed and trained the first baseline LSTM model architecture
-- [x] Designed the MVP system architecture and pipeline diagram
-- [x] Wrote the 1-2 page MVP scope document
 
 ### In Progress
 
@@ -58,15 +46,11 @@ The project is currently in the learning and experimentation stage. The first ex
 
 ### Planned
 
-- [ ] Build a landmark-based dataset
-- [ ] Collect Brazilian Sign Language examples
-- [ ] Design the first sign classification model
-- [ ] Train and evaluate the model
 - [ ] Analyze classification errors
 - [ ] Build a real-time recognition pipeline
 - [ ] Integrate the model into a usable application
 - [ ] Document the final system and results
-
+      
 ## Learning Path
 
 ```
@@ -133,15 +117,15 @@ MediaPipe provides 21 landmarks for each detected hand, each with spatial coordi
 
 ```mermaid
 flowchart TD
-    A[Câmera do usuário] --> B[MediaPipe Holistic]
-    B --> C{Detector Estático vs Dinâmico}
-    C -->|Baixo desvio-padrão| D[Modelo Estático MLP/RF]
-    C -->|Alto desvio-padrão| E[Modelo Dinâmico LSTM/GRU]
-    D --> F[Suavização temporal]
+    A[User Camera] --> B[MediaPipe Holistic]
+    B --> C{Static vs Dynamic Detector}
+    C -->|Low standard deviation| D[Static Model MLP/RF]
+    C -->|High standard deviation| E[Dynamic Model LSTM/GRU]
+    D --> F[Temporal smoothing]
     E --> F
-    F --> G[Texto traduzido]
-    G --> H[Overlay de legenda]
-    H --> I[Videochamada Meet/Zoom]
+    F --> G[Translated text]
+    G --> H[Subtitle overlay]
+    H --> I[Video call Meet/Zoom]
 ```
 
 A major challenge of sign language recognition is that a sign is not always defined by a single static hand position; movement over time can contain important information. This motivates studying two types of models: CNNs for spatial patterns in a single frame, and RNNs/LSTMs for sequences where the order of observations over time matters. The project will investigate how these two forms of information can be combined for sign recognition.
@@ -206,14 +190,18 @@ libras-sign-language-recognition/
 ├── README.md
 ├── .gitignore
 ├── requirements.txt
+├── config.py
+├── dicionario_oficial_libras.csv
 │
 ├── notebooks/
 │   ├── 01-mnist-classifier.ipynb
-│   └── 01-mnist-classifier.md
+│   ├── 01-mnist-classifier.md
+│   └── 03-baseline-classifier.ipynb
 │
 └── scripts/
     ├── hands_demo.py
     ├── holistic_demo.py
+    ├── extract_landmarks.py
     └── 02-mediapipe-hands-and-holistic.md
 ```
 
